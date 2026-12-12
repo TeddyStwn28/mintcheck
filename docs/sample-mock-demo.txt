@@ -1,0 +1,99 @@
+
+===== DEMO: healthy example =====
+
+*** MOCK DATA — invented fixture, not live market ***
+MintCheck — before you swap
+Good Cat (MOCK) (GCAT)
+mint: GoodCat111111111111111111111111111111111
+VERDICT: 🟢 Looks OK — still verify the mint   safety score 100/100
+
+✅ Is this a known token?
+   Listed on CoinGecko as Good Cat (MOCK) (GCAT), rank #142.
+   [mcap $118,000,000]
+✅ Can the team print more or freeze me?
+   Mint and freeze authority are both renounced. Supply cannot inflate and you cannot be frozen.
+   [both renounced]
+✅ Can I get out?
+   Deep DEX liquidity. A normal-size sell should barely move the price.
+   [reserve $3,300,000, est. impact $100 sell 0.01% / $1,000 sell 0.06%]
+✅ Who holds it?
+   No single wallet dominates supply.
+   [top1 4.1%, top10 18.0% of supply]
+✅ Are people rushing for the exit?
+   Buy/sell flow looks balanced.
+   [5100 buys vs 4750 sells (24h), price +3.2% 24h]
+✅ How new is this?
+   Pool has some history and trading activity.
+   [pool age 559d, 2 pool(s)]
+
+Risk check only, not financial advice. Always verify the mint from official links before swapping.
+Data: CoinGecko API + Solana RPC (read-only).
+Calls made:
+  - mock://coins/solana/contract/GoodCat111111111111111111111111111111111
+  - mock://onchain/networks/solana/tokens/GoodCat111111111111111111111111111111111/pools
+
+===== DEMO: risky example =====
+
+*** MOCK DATA — invented fixture, not live market ***
+MintCheck — before you swap
+Risky Moon (MOCK) (RMOON)
+mint: RiskyMoon1111111111111111111111111111111
+VERDICT: 🟠 High risk   safety score 39/100
+
+✅ Is this a known token?
+   Listed on CoinGecko as Risky Moon (MOCK) (RMOON), rank #1900.
+   [mcap $1,900,000]
+⚠️ Can the team print more or freeze me?
+   Freeze authority is still live: holders can be frozen and blocked from selling.
+   [freeze live]
+⛔ Can I get out?
+   Very thin liquidity. Even a small sell moves the price hard, and if the pool is pulled you may not be able to exit at all.
+   [reserve $38,000, est. impact $100 sell 0.5% / $1,000 sell 5.0%]
+⚠️ Who holds it?
+   Supply is fairly concentrated in the top wallets. Their selling would hurt.
+   [top1 16.0%, top10 47.0% of supply]
+⛔ Are people rushing for the exit?
+   Sells heavily outnumber buys in the last 24h — people are heading for the door.
+   [300 buys vs 720 sells (24h), price -18.5% 24h]
+⚠️ How new is this?
+   Oldest DEX pool is only 2 day(s) old. New pools are unproven and easiest to rug.
+   [pool age 2d, 1 pool(s)]
+
+Risk check only, not financial advice. Always verify the mint from official links before swapping.
+Data: CoinGecko API + Solana RPC (read-only).
+Calls made:
+  - mock://coins/solana/contract/RiskyMoon1111111111111111111111111111111
+  - mock://onchain/networks/solana/tokens/RiskyMoon1111111111111111111111111111111/pools
+
+===== DEMO: rug-shaped example =====
+
+*** MOCK DATA — invented fixture, not live market ***
+MintCheck — before you swap
+Unknown token (?)
+mint: RugPu11111111111111111111111111111111111
+VERDICT: 🔴 Avoid — rug-shaped   safety score 0/100
+
+⛔ Is this a known token?
+   Not listed on CoinGecko. Brand-new or obscure tokens are where most rugs live — verify the mint from the project's official links, not from a chat message.
+   [no CoinGecko listing]
+⛔ Can the team print more or freeze me?
+   Both mint AND freeze authority are still live: the team can create unlimited new tokens and freeze your wallet's tokens so you cannot sell.
+   [mint+freeze live]
+⛔ Can I get out?
+   Very thin liquidity. Even a small sell moves the price hard, and if the pool is pulled you may not be able to exit at all.
+   [reserve $4,500, est. impact $100 sell 4.3% / $1,000 sell 30.8%]
+⛔ Who holds it?
+   A handful of wallets hold most of the supply. One sell from them can crash the price — or they are the exit liquidity trap.
+   [top1 58.0%, top10 91.0% of supply]
+⛔ Are people rushing for the exit?
+   Sells heavily outnumber buys in the last 24h — people are heading for the door.
+   [40 buys vs 310 sells (24h)]
+⚠️ How new is this?
+   Oldest DEX pool is only 0 day(s) old. New pools are unproven and easiest to rug.
+   [pool age 0d, 1 pool(s)]
+
+Risk check only, not financial advice. Always verify the mint from official links before swapping.
+Data: CoinGecko API + Solana RPC (read-only).
+Calls made:
+  - mock://coins/solana/contract/RugPu11111111111111111111111111111111111
+  - mock://onchain/networks/solana/tokens/RugPu11111111111111111111111111111111111/pools

@@ -1,0 +1,30 @@
+MintCheck — before you swap
+Bonk (BONK)
+mint: DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263
+VERDICT: 🟡 Caution — know what you're buying   safety score 69/100
+
+✅ Is this a known token?
+   Listed on CoinGecko as Bonk (BONK), rank #157.
+   [mcap $166,305,895]
+✅ Can the team print more or freeze me?
+   Mint and freeze authority are both renounced. Supply cannot inflate and you cannot be frozen.
+   [both renounced]
+❔ Can I get out?
+   No DEX pool data returned. If you cannot see liquidity, assume exiting will be hard.
+   [no pool data]
+❔ Who holds it?
+   Holder concentration could not be read from Solana RPC.
+   [holders n/a]
+❔ Are people rushing for the exit?
+   No 24h DEX transaction data returned.
+   [tx n/a]
+❔ How new is this?
+   No DEX pool data returned, so pool age is unverified.
+   [age n/a, 0 pool(s)]
+
+Risk check only, not financial advice. Always verify the mint from official links before swapping.
+Data: CoinGecko API + Solana RPC (read-only).
+Calls made:
+  - https://api.coingecko.com/api/v3/coins/solana/contract/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263?localization=false&tickers=false&market_data=true&community_data=false&developer_data=false&sparkline=false
+  - https://api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools?page=1
+  - pool lookup failed (degraded): GET /onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools failed: HTTP Error 401: Unauthorized

@@ -1,0 +1,31 @@
+# Live Analyst-key check, 13 Dec 2026 00:25 WIB, pro-api.coingecko.com
+
+MintCheck — before you swap
+Wrapped SOL (WSOL)
+mint: So11111111111111111111111111111111111111112
+VERDICT: 🟢 Looks OK — still verify the mint   safety score 90/100
+
+✅ Is this a known token?
+   Listed on CoinGecko as Wrapped SOL (WSOL).
+   [mcap $811,194,023]
+✅ Can the team print more or freeze me?
+   Mint and freeze authority are both renounced. Supply cannot inflate and you cannot be frozen.
+   [both renounced]
+✅ Can I get out?
+   Deep DEX liquidity. A normal-size sell should barely move the price.
+   [reserve $5,041,861,566, est. impact $100 sell 0.00% / $1,000 sell 0.00%]
+❔ Who holds it?
+   Holder concentration could not be read from Solana RPC.
+   [holders n/a]
+✅ Are people rushing for the exit?
+   Buy/sell flow looks balanced.
+   [87611 buys vs 94226 sells (24h), price +2.0% 24h]
+✅ How new is this?
+   Pool has some history and trading activity.
+   [pool age 1256d, 20 pool(s)]
+
+Risk check only, not financial advice. Always verify the mint from official links before swapping.
+Data: CoinGecko API + Solana RPC (read-only).
+Calls made:
+  - https://pro-api.coingecko.com/api/v3/coins/solana/contract/So11111111111111111111111111111111111111112?localization=false&tickers=false&market_data=true&community_data=false&developer_data=false&sparkline=false
+  - https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/So11111111111111111111111111111111111111112/pools?page=1

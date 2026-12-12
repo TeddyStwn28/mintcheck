@@ -1,0 +1,32 @@
+# Live Analyst-key check, 13 Dec 2026 00:24 WIB, pro-api.coingecko.com
+# Pool endpoint now 200 with Analyst key (was 401 keyless): reserve/sell-pressure/pool-age populate. Holder check still ❔ (public Solana RPC limit) and lowers score honestly.
+
+MintCheck — before you swap
+Bonk (BONK)
+mint: DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263
+VERDICT: 🟢 Looks OK — still verify the mint   safety score 94/100
+
+✅ Is this a known token?
+   Listed on CoinGecko as Bonk (BONK), rank #157.
+   [mcap $166,587,758]
+✅ Can the team print more or freeze me?
+   Mint and freeze authority are both renounced. Supply cannot inflate and you cannot be frozen.
+   [both renounced]
+✅ Can I get out?
+   Deep DEX liquidity. A normal-size sell should barely move the price.
+   [reserve $654,346, est. impact $100 sell 0.03% / $1,000 sell 0.30%]
+❔ Who holds it?
+   Holder concentration could not be read from Solana RPC.
+   [holders n/a]
+✅ Are people rushing for the exit?
+   Buy/sell flow looks balanced.
+   [5622 buys vs 6826 sells (24h), price +1.6% 24h]
+✅ How new is this?
+   Pool has some history and trading activity.
+   [pool age 1437d, 20 pool(s)]
+
+Risk check only, not financial advice. Always verify the mint from official links before swapping.
+Data: CoinGecko API + Solana RPC (read-only).
+Calls made:
+  - https://pro-api.coingecko.com/api/v3/coins/solana/contract/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263?localization=false&tickers=false&market_data=true&community_data=false&developer_data=false&sparkline=false
+  - https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools?page=1
